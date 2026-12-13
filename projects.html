@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Проєкти — Микита Кісіль | Портфоліо</title>
+  <meta name="description" content="Мої проєкти: сайти, Telegram Mini Apps, боти, ігри.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="container">
+    <a class="logo" href="index.html"><span>&lt;</span>М.Кісіль<span>/&gt;</span></a>
+    <button class="icon-btn burger" id="burger" aria-label="Меню" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav">
+      <a href="index.html">Головна</a>
+      <a href="about.html">Про мене</a>
+      <a href="skills.html">Навички</a>
+      <a href="projects.html">Проєкти</a>
+      <a href="blog.html">Блог</a>
+      <a href="contacts.html">Контакти</a>
+      <button class="icon-btn" id="themeToggle" aria-label="Змінити тему">☾</button>
+    </nav>
+  </div>
+</header>
+<main class="container">
+
+  <div class="page-head">
+    <div class="eyebrow">Проєкти</div>
+    <h1>Мої роботи</h1>
+    <p class="lead">25 проєктів з мого GitHub. Позначка «Працює онлайн» — проєкт можна відкрити просто зараз. Оберіть категорію, щоб відфільтрувати.</p>
+  </div>
+  <div class="filters">
+    <button class="filter active" data-filter="all">Усі</button>
+    <button class="filter" data-filter="web">Сайти</button>
+    <button class="filter" data-filter="miniapp">Mini Apps</button>
+    <button class="filter" data-filter="bot">Боти</button>
+    <button class="filter" data-filter="game">Ігри</button>
+    <button class="filter" data-filter="tool">Інструменти</button>
+    <button class="filter" data-filter="study">Навчальні</button>
+  </div>
+  <section class="grid-3">
+      <article class="card project reveal" data-cat="web">
+        <img class="thumb" src="img/projects/asiamotor.jpg" alt="Asia Motor — інтернет-магазин" loading="lazy">
+        <div class="body">
+          <span class="badge">● Працює онлайн</span>
+          <h3>Asia Motor — інтернет-магазин</h3>
+          <p>Новий сайт магазину запчастин для китайських авто (Запоріжжя): 3D-головна, каталог із 2 639 реальних товарів з прайсу, сторінки товарів, «Моє авто», кошик, оформлення замовлення.</p>
+          <div><span class="tag">React</span><span class="tag">Three.js</span><span class="tag">GSAP</span><span class="tag">React Router</span></div>
+          <div class="links"><a href="https://k1s1l.github.io/AsiaMotor/" target="_blank" rel="noopener">Відкрити ↗</a><a href="https://github.com/k1s1l/AsiaMotor" target="_blank" rel="noopener">Код ↗</a></div>
+        </div>
+      </article>
+      <article class="card project reveal" data-cat="web">
+        <img class="thumb" src="img/projects/tanos.jpg" alt="Tanos — кіберклуб 24/7" loading="lazy">
+        <div class="body">
+          <span class="badge">● Працює онлайн</span>
+          <h3>Tanos — кіберклуб 24/7</h3>
+          <p>Лендинг кіберклубу в центрі Запоріжжя: зони клубу, ціни, бронювання. Заявки з сайту надходять у Telegram через Google Apps Script.</p>
+          <div><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Apps Script</span></div>
+          <div class="links"><a href="https://k1s1l.github.io/Tanos/" target="_blank" rel="noopener">Відкрити ↗</a><a href="https://github.com/k1s1l/Tanos" target="_blank" rel="noopener">Код ↗</a></div>
+        </div>
+      </article>
+      <article class="card project reveal" data-cat="web">
+        <img class="thumb" src="img/projects/imagecenter.jpg" alt="Image Center — модельне агентство" loading="lazy">
+        <div class="body">
+          <span class="badge">● Працює онлайн</span>
+          <h3>Image Center — модельне агентство</h3>
+          <p>Сайт модельного агентства та школи в Запоріжжі: напрями навчання, портфоліо моделей, запис на пробне заняття.</p>
+          <div><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+          <div class="links"><a href="https://k1s1l.github.io/imagecentermodels/" target="_blank" rel="noopener">Відкрити ↗</a><a href="https://github.com/k1s1l/imagecentermodels" target="_blank" rel="noopener">Код ↗</a></div>
+        </div>
+      </article>
+      <article class="card project reveal" data-cat="web">
+        <img class="thumb" src="img/projects/demo1.jpg" alt="250+ демо-сайтів для бізнесу" loading="lazy">
+        <div class="body">
+          <span class="badge">● Працює онлайн</span>
+          <h3>250+ демо-сайтів для бізнесу</h3>
+          <p>Серія лендингів для малого бізнесу в різних містах України — адвокати, стоматології, барбершопи, СТО, кав'ярні. Кожен сайт має послуги, фото, відгуки та контакти.</p>
+          <div><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Адаптивність</span></div>
+          <div class="links"><a href="https://k1s1l.github.io/demo/11-advokatov/" target="_blank" rel="noopener">Відкрити ↗</a><a href="https://github.com/k1s1l/demo" target="_blank" rel="noopener">Код ↗</a></div>
+        </div>
+      </article>
+      <article class="card project reveal" data-cat="web">
+        <img class="thumb" src="img/projects/otus.jpg" alt="Стоматологія «Отус»" loading="lazy">
+        <div class="body">
+          <span class="badge">● Працює онлайн</span>
+          <h3>Стоматологія «Отус»</h3>
+          <p>Сайт стоматологічної клініки: послуги, лікарі, відгуки та запис на прийом з першого екрана.</p>
+          <div><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+          <div class="links"><a href="https://k1s1l.github.io/otus-dental/" target="_blank" rel="noopener">Відкрити ↗</a><a href="https://github.com/k1s1l/otus-dental" target="_blank" rel="noopener">Код ↗</a></div>
+        </div>
+      </article>
+      <article class="card project reveal" data-cat="web">
+        <img class="thumb" src="img/projects/vet.jpg" alt="Ветклініка «Друг»" loading="lazy">
+        <div class="body">
+          <span class="badge">● Працює онлайн</span>
+          <h3>Ветклініка «Друг»</h3>
+          <p>Сайт ветеринарної клініки, що працює з 1994 року: послуги, виклик лікаря додому, відгуки, запис.</p>
+          <div><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+          <div class="links"><a href="https://k1s1l.github.io/vet-drug/" target="_blank" rel="noopener">Відкрити ↗</a><a href="https://github.com/k1s1l/vet-drug" target="_blank" rel="noopener">Код ↗</a></div>
+        </div>
+      </article>
+      <article class="card project reveal" data-cat="web">
+        <img class="thumb" src="img/projects/forsazh.jpg" alt="СТО «Форсаж»" loading="lazy">
+        <div class="body">
+          <span class="badge">● Працює онлайн</span>
+          <h3>СТО «Форсаж»</h3>
+          <p>Сайт автосервісу: ремонт від двигуна до фарбування, виїзд майстра, запис на ремонт.</p>
+          <div><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+          <div class="links"><a href="https://k1s1l.github.io/forsazh-sto/" target="_blank" rel="noopener">Відкрити ↗</a><a href="https://github.com/k1s1l/forsazh-sto" target="_blank" rel="noopener">Код ↗</a></div>
+        </div>
+      </article>
+      <article class="card project reveal" data-cat="miniapp game">
+        <img class="thumb" src="img/projects/garden.jpg" alt="Грядка — ферма в Telegram" loading="lazy">
+        <div class="body">
+          <span class="badge">● Працює онлайн</span>
+          <h3>Грядка — ферма в Telegram</h3>
+          <p>Прототип ферми для Telegram Mini App: грядки, ліс з ресурсами, тварини, будинок на 5 рівнів, кухня, крамниця. Прогрес зберігається в хмарі Telegram.</p>
+          <div><span class="tag">JavaScript</span><span class="tag">Canvas</span><span class="tag">Telegram WebApp</span></div>
+          <div class="links"><a href="https://k1s1l.github.io/garden/" target="_blank" rel="noopener">Відкрити ↗</a><a href="https://github.com/k1s1l/garden" target="_blank" rel="noopener">Код ↗</a></div>
+        </div>
+      </article>
+      <article class="card project reveal" data-cat="miniapp game">
+        <img class="thumb" src="img/projects/nighthunt.jpg" alt="Нічне полювання" loading="lazy">
+        <div class="body">
+          <span class="badge">● Працює онлайн</span>
+          <h3>Нічне полювання</h3>
+          <p>Гра-виживання для Telegram Mini App: герой стріляє сам, гравець ухиляється від хвиль монстрів, збирає досвід і обирає покращення. Є бос і демо-режим.</p>
+          <div><span class="tag">JavaScript</span><span class="tag">Canvas</span><span class="tag">Telegram WebApp</span></div>
+          <div class="links"><a href="https://k1s1l.github.io/night-hunt/" target="_blank" rel="noopener">Відкрити ↗</a><a href="https://github.com/k1s1l/night-hunt" target="_blank" rel="noopener">Код ↗</a></div>
+        </div>
+      </article>
+      <article class="card project reveal" data-cat="miniapp game">
+        <img class="thumb" src="img/projects/monopolia.jpg" alt="Магнат — настільна гра" loading="lazy">
+        <div class="body">
+          <span class="badge">● Працює онлайн</span>
+          <h3>Магнат — настільна гра</h3>
+          <p>Класична гра про нерухомість як Telegram Mini App: 2–4 гравці, боти, що самі оцінюють угоди, будинки й готелі, застава, обмін. Увесь код — в одному файлі.</p>
+          <div><span class="tag">JavaScript</span><span class="tag">Telegram WebApp</span></div>
+          <div class="links"><a href="https://k1s1l.github.io/monopolia/" target="_blank" rel="noopener">Відкрити ↗</a><a href="https://github.com/k1s1l/monopolia" target="_blank" rel="noopener">Код ↗</a></div>
+        </div>
+      </article>
+      <article class="card project reveal" data-cat="miniapp">
+        <img class="thumb" src="img/projects/filsem.jpg" alt="FILSEM store" loading="lazy">
+        <div class="body">
+          <span class="badge repo">Код на GitHub</span>
+          <h3>FILSEM store</h3>
+          <p>Магазин Telegram-каналу у вигляді Mini App: кросівки та одяг Nike, Jordan, New Balance з фото, цінами й розмірами. Бот відкриває магазин кнопкою меню.</p>
+          <div><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Zustand</span><span class="tag">Railway</span></div>
+          <div class="links"><a href="https://github.com/k1s1l/filsem_store" target="_blank" rel="noopener">Код ↗</a></div>
+        </div>
+      </article>
+      <article class="card project reveal" data-cat="miniapp">
+        <img class="thumb" src="img/projects/snake.jpg" alt="Casual snake drop" loading="lazy">
+        <div class="body">
+          <span class="badge repo">Код на GitHub</span>
+          <h3>Casual snake drop</h3>
+          <p>Mini App-магазин одягу. Новий магазин створюється з експорту Telegram-каналу скриптом: пости перетворюються на картки товарів.</p>
+          <div><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Python</span><span class="tag">Railway</span></div>
+          <div class="links"><a href="https://github.com/k1s1l/Casual_snake_drop" target="_blank" rel="noopener">Код ↗</a></div>
+        </div>
+      </article>
+      <article class="card project reveal" data-cat="miniapp">
+        <img class="thumb" src="img/projects/kram.jpg" alt="КРАМ — мультикаталог" loading="lazy">
+        <div class="body">
+          <span class="badge repo">Код на GitHub</span>
+          <h3>КРАМ — мультикаталог</h3>
+          <p>Демоверсія Mini App з кількома каталогами: кросівки, одяг, парфумерія, годинники, аксесуари. Каталог перемикається однією змінною середовища, є автотести.</p>
+          <div><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Vite</span></div>
+          <div class="links"><a href="https://github.com/k1s1l/mini-apps-test" target="_blank" rel="noopener">Код ↗</a></div>
+        </div>
+      </article>
+      <article class="card project reveal" data-cat="bot">
+        <img class="thumb" src="img/projects/photobattle.svg" alt="Photo Battle Bot" loading="lazy">
+        <div class="body">
+          <span class="badge repo">Код на GitHub</span>
+          <h3>Photo Battle Bot</h3>
+          <p>Telegram-бот для фотобатлів на вибування: збирає роботи, розбиває на пари, готує пости для каналу, рахує голоси, проводить переголосування при нічиїй.</p>
+          <div><span class="tag">TypeScript</span><span class="tag">Telegraf</span><span class="tag">PostgreSQL</span><span class="tag">Prisma</span><span class="tag">Redis</span><span class="tag">Docker</span></div>
+          <div class="links"><a href="https://github.com/k1s1l/photobatteel" target="_blank" rel="noopener">Код ↗</a></div>
+        </div>
+      </article>
+      <article class="card project reveal" data-cat="bot">
+        <img class="thumb" src="img/projects/nexshop.svg" alt="NexShop — ШІ-продавець" loading="lazy">
+        <div class="body">
+          <span class="badge repo">Код на GitHub</span>
+          <h3>NexShop — ШІ-продавець</h3>
+          <p>Бот інтернет-магазину одягу: розуміє вільний текст і фото (Claude API), перевіряє реальні залишки в базі, пропонує альтернативи, оформлює доставку Новою Поштою.</p>
+          <div><span class="tag">Python</span><span class="tag">aiogram</span><span class="tag">Claude API</span><span class="tag">PostgreSQL</span></div>
+          <div class="links"><a href="https://github.com/k1s1l/NexShop" target="_blank" rel="noopener">Код ↗</a></div>
+        </div>
+      </article>
+      <article class="card project reveal" data-cat="bot">
+        <img class="thumb" src="img/projects/orderbot.svg" alt="Order Bot" loading="lazy">
+        <div class="body">
+          <span class="badge repo">Код на GitHub</span>
+          <h3>Order Bot</h3>
+          <p>ШІ-асистент магазину: консультує клієнтів, відповідає на FAQ, оформлює замовлення в Telegram і сам синхронізує каталог з Google Таблиці.</p>
+          <div><span class="tag">Node.js</span><span class="tag">grammY</span><span class="tag">Claude API</span><span class="tag">Google Sheets</span></div>
+          <div class="links"><a href="https://github.com/k1s1l/order-bot" target="_blank" rel="noopener">Код ↗</a></div>
+        </div>
+      </article>
+      <article class="card project reveal" data-cat="bot tool">
+        <img class="thumb" src="img/projects/giftsniper.jpg" alt="Снайпер Telegram-подарунків" loading="lazy">
+        <div class="body">
+          <span class="badge repo">Код на GitHub</span>
+          <h3>Снайпер Telegram-подарунків</h3>
+          <p>Бот стежить за новими лотами на маркетплейсі Portals, рахує знижку й прибуток з урахуванням комісії та лімітів бюджету, має веб-панель.</p>
+          <div><span class="tag">Python</span><span class="tag">Telegram API</span></div>
+          <div class="links"><a href="https://github.com/k1s1l/gift-sniper" target="_blank" rel="noopener">Код ↗</a></div>
+        </div>
+      </article>
+      <article class="card project reveal" data-cat="tool">
+        <img class="thumb" src="img/projects/clipper.svg" alt="Clipper: Twitch → TikTok" loading="lazy">
+        <div class="body">
+          <span class="badge repo">Код на GitHub</span>
+          <h3>Clipper: Twitch → TikTok</h3>
+          <p>Програма для Windows: бере кліпи стримера з Twitch і робить вертикальні відео з субтитрами. ШІ-пошук знаходить найгучніші моменти стріму.</p>
+          <div><span class="tag">Python</span><span class="tag">FFmpeg</span><span class="tag">Groq AI</span><span class="tag">GitHub Actions</span></div>
+          <div class="links"><a href="https://github.com/k1s1l/Twitch" target="_blank" rel="noopener">Код ↗</a></div>
+        </div>
+      </article>
+      <article class="card project reveal" data-cat="tool">
+        <img class="thumb" src="img/projects/parcer.jpg" alt="Парсер клієнтів" loading="lazy">
+        <div class="body">
+          <span class="badge">● Працює онлайн</span>
+          <h3>Парсер клієнтів</h3>
+          <p>Пошук компаній за категорією та містом через Google Places API з експортом результатів в Excel або CSV.</p>
+          <div><span class="tag">JavaScript</span><span class="tag">Google Places API</span></div>
+          <div class="links"><a href="https://k1s1l.github.io/parcer-client/" target="_blank" rel="noopener">Відкрити ↗</a><a href="https://github.com/k1s1l/parcer-client" target="_blank" rel="noopener">Код ↗</a></div>
+        </div>
+      </article>
+      <article class="card project reveal" data-cat="game">
+        <img class="thumb" src="img/projects/bughunter.jpg" alt="Syntax Striker" loading="lazy">
+        <div class="body">
+          <span class="badge">● Працює онлайн</span>
+          <h3>Syntax Striker</h3>
+          <p>Браузерна гра в стилі терміналу на 18 модулів для тренування знань HTML, CSS і JavaScript.</p>
+          <div><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+          <div class="links"><a href="https://k1s1l.github.io/bughunter/" target="_blank" rel="noopener">Відкрити ↗</a><a href="https://github.com/k1s1l/bughunter" target="_blank" rel="noopener">Код ↗</a></div>
+        </div>
+      </article>
+      <article class="card project reveal" data-cat="web study">
+        <img class="thumb" src="img/projects/mandrivnik.jpg" alt="Мандрівник UA" loading="lazy">
+        <div class="body">
+          <span class="badge">● Працює онлайн</span>
+          <h3>Мандрівник UA</h3>
+          <p>Практична робота №7: багатосторінковий сайт туристичної компанії зі слоганом «Світ ближче, ніж здається!».</p>
+          <div><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+          <div class="links"><a href="https://k1s1l.github.io/mandrivnik/" target="_blank" rel="noopener">Відкрити ↗</a><a href="https://github.com/k1s1l/mandrivnik" target="_blank" rel="noopener">Код ↗</a></div>
+        </div>
+      </article>
+      <article class="card project reveal" data-cat="study">
+        <img class="thumb" src="img/projects/calc.jpg" alt="Калькулятор" loading="lazy">
+        <div class="body">
+          <span class="badge">● Працює онлайн</span>
+          <h3>Калькулятор</h3>
+          <p>Чотири дії, відсотки, зміна знака, керування з клавіатури, захист від ділення на нуль.</p>
+          <div><span class="tag">JavaScript</span><span class="tag">CSS Grid</span></div>
+          <div class="links"><a href="projects/calculator/" target="_blank" rel="noopener">Відкрити ↗</a><a href="https://github.com/k1s1l/portfolio-pr24/tree/main/projects/calculator" target="_blank" rel="noopener">Код ↗</a></div>
+        </div>
+      </article>
+      <article class="card project reveal" data-cat="study">
+        <img class="thumb" src="img/projects/todo.jpg" alt="Список справ" loading="lazy">
+        <div class="body">
+          <span class="badge">● Працює онлайн</span>
+          <h3>Список справ</h3>
+          <p>Додавання, позначення й видалення завдань, фільтри «усі / активні / виконані», збереження в браузері.</p>
+          <div><span class="tag">JavaScript</span><span class="tag">localStorage</span></div>
+          <div class="links"><a href="projects/todo/" target="_blank" rel="noopener">Відкрити ↗</a><a href="https://github.com/k1s1l/portfolio-pr24/tree/main/projects/todo" target="_blank" rel="noopener">Код ↗</a></div>
+        </div>
+      </article>
+      <article class="card project reveal" data-cat="study">
+        <img class="thumb" src="img/projects/htmlguide.svg" alt="Довідник з HTML" loading="lazy">
+        <div class="body">
+          <span class="badge">● Працює онлайн</span>
+          <h3>Довідник з HTML</h3>
+          <p>Конспект основ HTML з прикладами коду: теги, атрибути, блокові й рядкові елементи, посилання, списки.</p>
+          <div><span class="tag">HTML5</span><span class="tag">CSS3</span></div>
+          <div class="links"><a href="projects/html-guide/" target="_blank" rel="noopener">Відкрити ↗</a><a href="https://github.com/k1s1l/portfolio-pr24/tree/main/projects/html-guide" target="_blank" rel="noopener">Код ↗</a></div>
+        </div>
+      </article>
+      <article class="card project reveal" data-cat="study">
+        <img class="thumb" src="img/projects/kisil.jpg" alt="Перше портфоліо" loading="lazy">
+        <div class="body">
+          <span class="badge">● Працює онлайн</span>
+          <h3>Перше портфоліо</h3>
+          <p>Попередня версія мого сайту-портфоліо: п'ять сторінок, темна тема, фільтр проєктів.</p>
+          <div><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+          <div class="links"><a href="https://k1s1l.github.io/KisilNikita/" target="_blank" rel="noopener">Відкрити ↗</a><a href="https://github.com/k1s1l/KisilNikita" target="_blank" rel="noopener">Код ↗</a></div>
+        </div>
+      </article>
+  </section>
+  <p class="more-links">Ще сайти для бізнесу: <a href="https://k1s1l.github.io/gas-engineering-zp/" target="_blank" rel="noopener">Gas engineering (ГБО)</a> · <a href="https://k1s1l.github.io/pandashina/" target="_blank" rel="noopener">ПандаШина</a> · <a href="https://k1s1l.github.io/demo/kyiv-shibuya/" target="_blank" rel="noopener">Shibuya (Київ)</a> · <a href="https://k1s1l.github.io/demo/lviv-famiglia/" target="_blank" rel="noopener">Famiglia (Львів)</a></p>
+
+  <section class="section card reveal">
+    <div class="eyebrow">Детальніше</div>
+    <h2>Кейс: Asia Motor</h2>
+    <div class="grid-2">
+      <div><h3>Задача</h3><p class="muted">Магазину запчастин для китайських авто потрібен сучасний сайт, де покупець швидко знаходить деталь саме для свого автомобіля.</p></div>
+      <div><h3>Рішення</h3><p class="muted">3D-головна з моделлю авто, каталог із 2 639 товарів, імпортований з прайсу 1С, функція «Моє авто», кошик і оформлення замовлення.</p></div>
+      <div><h3>Технології</h3><p class="muted">React, React Router, Three.js, GSAP; статичні сторінки, sitemap і robots.txt для пошукових систем; публікація на GitHub Pages.</p></div>
+      <div><h3>Чого навчився</h3><p class="muted">Працювати з великим каталогом, оптимізувати 3D-модель для вебу, готувати сайт до запуску на справжньому домені.</p></div>
+    </div>
+  </section>
+
+</main>
+<footer class="footer">
+  <div class="container">
+    <span>© <span id="year">2026</span> Микита Кісіль. Сайт-портфоліо, практична робота №24.</span>
+    <span><a href="https://github.com/k1s1l/" target="_blank" rel="noopener">GitHub</a> · <a href="https://github.com/k1s1l/portfolio-pr24" target="_blank" rel="noopener">Код сайту</a> · <a href="contacts.html">Написати мені</a></span>
+  </div>
+</footer>
+<button class="to-top" id="toTop" aria-label="Нагору">↑</button>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Блог — Микита Кісіль | Портфоліо</title>
+  <meta name="description" content="Нотатки про веб-розробку, ботів і Telegram Mini Apps.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="container">
+    <a class="logo" href="index.html"><span>&lt;</span>М.Кісіль<span>/&gt;</span></a>
+    <button class="icon-btn burger" id="burger" aria-label="Меню" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav">
+      <a href="index.html">Головна</a>
+      <a href="about.html">Про мене</a>
+      <a href="skills.html">Навички</a>
+      <a href="projects.html">Проєкти</a>
+      <a href="blog.html">Блог</a>
+      <a href="contacts.html">Контакти</a>
+      <button class="icon-btn" id="themeToggle" aria-label="Змінити тему">☾</button>
+    </nav>
+  </div>
+</header>
+<main class="container">
+
+  <div class="page-head">
+    <div class="eyebrow">Блог</div>
+    <h1>Нотатки розробника</h1>
+    <p class="lead">Короткі висновки з моїх проєктів — для таких самих початківців, як я.</p>
+  </div>
+  <section>
+    <article class="post reveal">
+      <time datetime="2026-12-10">10.12.2026</time>
+      <div>
+        <h3>Telegram Mini App: з чого почати</h3>
+        <p class="muted">Будь-яка сторінка на GitHub Pages може стати мініапкою.</p>
+        <details><summary>Читати далі</summary><p>Mini App — це звичайна вебсторінка. Я роблю гру або магазин як сайт, публікую на GitHub Pages, а в @BotFather командою /newapp вказую його адресу. Далі підключаю telegram-web-app.js: так гра дізнається ім'я користувача, вмикає вібровідгук і зберігає прогрес у CloudStorage. «Магнат» узагалі вміщується в один файл index.html.</p></details>
+      </div>
+    </article>
+    <article class="post reveal">
+      <time datetime="2026-11-24">24.11.2026</time>
+      <div>
+        <h3>ШІ в боті-продавці: чому залишки — тільки з бази</h3>
+        <p class="muted">Що можна довірити ШІ, а що ні.</p>
+        <details><summary>Читати далі</summary><p>У NexShop Claude розбирає вільний текст і фото: визначає бренд, модель і розмір. Але чи є товар у наявності, бот перевіряє лише в базі даних — інакше ШІ може «вигадати» розмір, якого немає. Правило просте: ШІ розуміє клієнта, а факти беруться з бази.</p></details>
+      </div>
+    </article>
+    <article class="post reveal">
+      <time datetime="2026-11-05">05.11.2026</time>
+      <div>
+        <h3>Сайт для бізнесу: що має бути на першому екрані</h3>
+        <p class="muted">Висновки після десятків лендингів.</p>
+        <details><summary>Читати далі</summary><p>Назва й чим займається компанія, місто, головна кнопка дії («Записатися», «Зателефонувати»), кілька чесних цифр (рейтинг, кількість відгуків, роки роботи) і живе фото. Усе інше — нижче. Так людина за п'ять секунд розуміє, що потрапила куди треба.</p></details>
+      </div>
+    </article>
+    <article class="post reveal">
+      <time datetime="2026-10-18">18.10.2026</time>
+      <div>
+        <h3>Де зберігати токен бота</h3>
+        <p class="muted">Найчастіша помилка новачків.</p>
+        <details><summary>Читати далі</summary><p>Токен бота — це ключ до нього. Його не можна писати в коді чи викладати на GitHub. Я зберігаю токен у змінних середовища Railway (Variables), а в репозиторії лишаю тільки файл .env.example з назвами змінних без значень.</p></details>
+      </div>
+    </article>
+  </section>
+  <section class="section grid-2">
+    <div>
+      <div class="eyebrow">Інфографіка</div>
+      <h2>Мій шлях у розробці</h2>
+      <p class="muted" style="margin-bottom:16px">Що вже пройдено (сині точки) і що попереду (помаранчева).</p>
+      <svg class="card" viewBox="0 0 460 200" role="img" aria-label="Дорожня карта навчання" style="padding:10px">
+        <style>.n{animation:pop 2.4s ease-in-out infinite}.n2{animation-delay:.4s}.n3{animation-delay:.8s}.n4{animation-delay:1.2s}.n5{animation-delay:1.6s}@keyframes pop{0%,100%{opacity:.55}50%{opacity:1}}text{font-family:sans-serif;font-size:13px;fill:currentColor}</style>
+        <path d="M40 150 C 110 40, 170 40, 230 110 S 360 170, 420 60" fill="none" stroke="#2f5bea" stroke-width="4" stroke-dasharray="8 8"/>
+        <g class="n"><circle cx="40" cy="150" r="16" fill="#2f5bea"/><text x="40" y="186" text-anchor="middle">HTML/CSS/JS</text></g>
+        <g class="n n2"><circle cx="135" cy="68" r="16" fill="#2f5bea"/><text x="135" y="40" text-anchor="middle">Боти</text></g>
+        <g class="n n3"><circle cx="230" cy="110" r="16" fill="#2f5bea"/><text x="230" y="146" text-anchor="middle">Mini Apps</text></g>
+        <g class="n n4"><circle cx="330" cy="150" r="16" fill="#2f5bea"/><text x="330" y="186" text-anchor="middle">React + 3D</text></g>
+        <g class="n n5"><circle cx="420" cy="60" r="16" fill="#f2994a"/><text x="420" y="32" text-anchor="middle">Бекенд</text></g>
+      </svg>
+    </div>
+    <div class="card reveal">
+      <h2>Є питання чи ідея?</h2>
+      <p class="muted" style="margin-bottom:16px">Напишіть мені — обговоримо сайт, бота або Mini App.</p>
+      <a class="btn btn-primary" href="contacts.html">Написати мені</a>
+    </div>
+  </section>
+
+</main>
+<footer class="footer">
+  <div class="container">
+    <span>© <span id="year">2026</span> Микита Кісіль. Сайт-портфоліо, практична робота №24.</span>
+    <span><a href="https://github.com/k1s1l/" target="_blank" rel="noopener">GitHub</a> · <a href="https://github.com/k1s1l/portfolio-pr24" target="_blank" rel="noopener">Код сайту</a> · <a href="contacts.html">Написати мені</a></span>
+  </div>
+</footer>
+<button class="to-top" id="toTop" aria-label="Нагору">↑</button>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Контакти — Микита Кісіль | Портфоліо</title>
+  <meta name="description" content="Як зі мною зв'язатися.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="container">
+    <a class="logo" href="index.html"><span>&lt;</span>М.Кісіль<span>/&gt;</span></a>
+    <button class="icon-btn burger" id="burger" aria-label="Меню" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav">
+      <a href="index.html">Головна</a>
+      <a href="about.html">Про мене</a>
+      <a href="skills.html">Навички</a>
+      <a href="projects.html">Проєкти</a>
+      <a href="blog.html">Блог</a>
+      <a href="contacts.html">Контакти</a>
+      <button class="icon-btn" id="themeToggle" aria-label="Змінити тему">☾</button>
+    </nav>
+  </div>
+</header>
+<main class="container">
+
+  <div class="page-head">
+    <div class="eyebrow">Контакти</div>
+    <h1>Давайте поспілкуємося</h1>
+    <p class="lead">Відкритий до практики, стажування, спільних проєктів і замовлень на сайти, ботів чи Mini Apps.</p>
+  </div>
+  <section class="contact">
+    <div>
+      <ul class="contact-list">
+        <li><span class="ic">🐙</span><div><b>GitHub</b><br><a href="https://github.com/k1s1l/" target="_blank" rel="noopener">github.com/k1s1l</a></div></li>
+        <li><span class="ic">📁</span><div><b>Код цього сайту</b><br><a href="https://github.com/k1s1l/portfolio-pr24" target="_blank" rel="noopener">github.com/k1s1l/portfolio-pr24</a></div></li>
+        <li><span class="ic">🌐</span><div><b>Мої сайти онлайн</b><br><a href="https://k1s1l.github.io/AsiaMotor/" target="_blank" rel="noopener">k1s1l.github.io</a></div></li>
+      </ul>
+      <div class="faq reveal" style="margin-top:24px">
+        <h2>Часті питання</h2>
+        <details><summary>На чому зроблено цей сайт?</summary><p>На чистих HTML, CSS і JavaScript, без конструкторів і фреймворків. Розміщено безкоштовно на GitHub Pages.</p></details>
+        <details><summary>Чи можна подивитися код проєктів?</summary><p>Так, біля кожного проєкту є посилання «Код» на репозиторій GitHub.</p></details>
+        <details><summary>Що таке Telegram Mini App?</summary><p>Вебзастосунок, що відкривається всередині Telegram: магазин чи гра без встановлення окремої програми.</p></details>
+        <details><summary>Як працює форма?</summary><p>Після перевірки полів відкривається GitHub із готовим повідомленням для мене — залишається натиснути «Submit».</p></details>
+      </div>
+    </div>
+    <form class="card" id="contactForm" novalidate>
+      <h2>Форма зворотного зв'язку</h2>
+      <div class="field"><label for="name">Ім'я</label><input id="name" name="name" placeholder="Ваше ім'я"><span class="error" id="nameErr"></span></div>
+      <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" placeholder="you@example.com"><span class="error" id="emailErr"></span></div>
+      <div class="field"><label for="topic">Тема</label>
+        <select id="topic" name="topic"><option>Практика / стажування</option><option>Замовлення сайту</option><option>Telegram-бот або Mini App</option><option>Інше</option></select></div>
+      <div class="field"><label for="message">Повідомлення</label><textarea id="message" name="message" rows="5" placeholder="Розкажіть коротко, що вас цікавить"></textarea><span class="error" id="messageErr"></span></div>
+      <button class="btn btn-primary" type="submit">Надіслати</button>
+      <div class="success" id="success">Готово! У новій вкладці відкрився GitHub з вашим повідомленням — натисніть «Submit», щоб надіслати.</div>
+    </form>
+  </section>
+
+</main>
+<footer class="footer">
+  <div class="container">
+    <span>© <span id="year">2026</span> Микита Кісіль. Сайт-портфоліо, практична робота №24.</span>
+    <span><a href="https://github.com/k1s1l/" target="_blank" rel="noopener">GitHub</a> · <a href="https://github.com/k1s1l/portfolio-pr24" target="_blank" rel="noopener">Код сайту</a> · <a href="contacts.html">Написати мені</a></span>
+  </div>
+</footer>
+<button class="to-top" id="toTop" aria-label="Нагору">↑</button>
+<script src="js/main.js"></script>
+</body>
+</html>
